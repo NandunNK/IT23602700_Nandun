@@ -1,0 +1,10 @@
+GitHub Repository Link:
+[Please insert your public GitHub repository link here]
+
+Instructions for the student:
+1. Initialize a Git repository in the 'IT23602700_test_automation' folder.
+2. Commit all files (including the Playwright scripts, README, requirements.txt, and the Excel file).
+3. Create a new public repository on GitHub.
+4. Push your local repository to the remote GitHub repository.
+5. Replace the placeholder above with the URL of your GitHub repository.
+6. Make sure the repository is PUBLIC so the lecturer can access it.
